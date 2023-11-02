@@ -1,7 +1,7 @@
 + 依赖
 
     ```
-    $ apt install gtk3 fontconfig xorgproto ninja cmake clang pkg-config llvm python3 python-pip
+    $ apt install gtk3 fontconfig xorgproto ninja cmake clang pkg-config llvm python3 python-pip libglvnd-dev
     ```
     安装高版本`dart-sdk`
 
