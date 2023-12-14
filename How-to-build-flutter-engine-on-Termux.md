@@ -21,5 +21,5 @@
 + 打包`dart-sdk.tar.gz`和`engine.tar.gz`
 
     ```
-    $ make install
+    $ make release
     ```
